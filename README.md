@@ -16,3 +16,5 @@ python app.py
 - PUT  /api/empleados/{id}
 - DELETE /api/empleados/{id}
 - GET  /api/reportes/promedio-salarios
+
+<img width="1488" height="788" alt="image" src="https://github.com/user-attachments/assets/68fabcec-aeeb-4e7d-a270-8f87b5787fa2" />
